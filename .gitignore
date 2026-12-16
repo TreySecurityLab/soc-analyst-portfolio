@@ -1,0 +1,55 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*.tmp
+*~
+
+# Sensitive material
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+.env
+.env.*
+secrets/
+private/
+
+# Packet captures
+*.pcap
+*.pcapng
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
+# Local backups
+*-backups/
+
+# Sensitive configuration and licensing
+*.lic
+*.license
+*.kdb
+*.ovpn
+*.rdp
+*.ppk
+*.jks
+*.keystore
+
+# Raw investigation artifacts
+*.evtx
+*.dmp
+*.raw
+*.mem
+*.vmem
+
+# Local credentials and unpublished evidence
+credentials/
+unredacted/
+raw-evidence/
+.git-credentials
